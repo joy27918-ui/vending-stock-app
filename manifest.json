@@ -1,0 +1,15 @@
+{
+  "name": "Vending Stock v2.0",
+  "short_name": "Vending Stock",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1936",
+  "theme_color": "#0b1936",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
